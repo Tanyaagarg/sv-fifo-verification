@@ -1,0 +1,22 @@
+# Simulation build outputs
+*.vvp
+*.vcd
+*.wlf
+*.ucdb
+*.acdb
+dump.vcd
+transcript
+
+# Simulator work libraries / junk
+work/
+csrc/
+INCA_libs/
+xsim.dir/
+*.log
+*.jou
+*.history
+
+# Editor / OS cruft
+.vscode/
+.DS_Store
+Thumbs.db
